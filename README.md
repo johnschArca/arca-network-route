@@ -2,7 +2,7 @@ The ARCA Network Route
 
 An animated, game-style map of the ARCA Network overland route. Press Play and a vehicle drives through all 49 stops of the ARCA Camp Directory, from the United States in the north to Brazil in the south-east, with a ferry leg across the Darién Gap.
 
-Play it: https://YOUR-USERNAME.github.io/arca-network-route/
+Play it: https://johnschArca.github.io/arca-network-route/
 
 (Replace YOUR-USERNAME and the repository name with your own once GitHub Pages is enabled.)
 
