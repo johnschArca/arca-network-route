@@ -4,7 +4,6 @@ An animated, game-style map of the ARCA Network overland route. Press Play and a
 
 Play it: https://johnschArca.github.io/arca-network-route/
 
-(Replace YOUR-USERNAME and the repository name with your own once GitHub Pages is enabled.)
 
 Features
 49 stops in one continuous route, with the name, city and country shown at every stop
@@ -53,4 +52,5 @@ Español (resumen)
 
 Juego animado con la ruta de ARCA Network: al pulsar Play, un vehículo (camper, moto de aventura o bicicleta de viaje) recorre las 49 paradas del directorio. Es un solo archivo HTML, sin claves ni librerías. Para publicarlo, súbelo como index.html a un repositorio y activa GitHub Pages en Settings → Pages.
 
-License
+License @eltipviajero https://www.eltipviajero.com
+
